@@ -38,7 +38,7 @@
           inherit version;
           src = pkgs.lib.cleanSource ./.;
           subPackages = [ "cmd/protoc-gen-go-aip" ];
-          vendorHash = "sha256-iFqoOvDN8NdfUP30Mk8ZRinF7Pey3Kswp4ZQl6QwUtA=";
+          vendorHash = "sha256-msxoleSrKaLFCD40vaGcJtas0wztHqFIfWa/oMVaoPs=";
           ldflags = [
             "-s"
             "-w"
